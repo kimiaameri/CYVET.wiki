@@ -1,9 +1,9 @@
 Welcome to the CYVET wiki!
 This project started with finding some links by searching in google with the following methods:
 * Search with defined keywords
-** API google search
-** [Googlesearch](https://github.com/MarioVilas/googlesearch)
-** Google package in Python
+* * API google search
+* * [Googlesearch](https://github.com/MarioVilas/googlesearch)
+* * Google package in Python
 These search provide us with ~10000 links with the following keyword:
 
 `keywords=['industrial IOT','industrial control','industrial automat',
